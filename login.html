@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for Employee Portal, Employee ID 3203611.">
+  <title>Employee Portal | Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Employee Portal home">
+        <span class="brand-mark">EP</span>
+        <span>Employee Portal</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="nav-panel" id="primary-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="login.html" aria-current="page">Login</a></li>
+        </ul>
+        <span class="employee-pill">Employee ID: 3203611</span>
+      </div>
+    </nav>
+  </header>
+
+  <main class="login-main">
+    <section class="login-shell" aria-labelledby="login-title">
+      <div class="login-card">
+        <div class="login-header">
+          <p class="eyebrow">Employee ID: 3203611</p>
+          <h1 id="login-title">Sign in to Employee Portal</h1>
+          <p>Enter your details to continue to your workspace.</p>
+        </div>
+
+        <form class="login-form" id="login-form" novalidate>
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" autocomplete="username" placeholder="Enter username">
+            <small class="error-message" data-error-for="username"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com">
+            <small class="error-message" data-error-for="email"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-field">
+              <input type="password" id="password" name="password" autocomplete="current-password" placeholder="Enter password">
+              <button class="password-toggle" type="button" aria-label="Show password">Show</button>
+            </div>
+            <div class="strength-meter" aria-hidden="true">
+              <span></span>
+            </div>
+            <small class="error-message" data-error-for="password"></small>
+          </div>
+
+          <label class="checkbox-row" for="remember">
+            <input type="checkbox" id="remember" name="remember">
+            <span>Remember me</span>
+          </label>
+
+          <button class="btn btn-primary btn-full" type="submit">Submit</button>
+          <p class="form-note">Employee ID: 3203611 is linked to this portal session.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Employee Portal. All rights reserved.</p>
+      <p>Employee ID: 3203611</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean employee portal landing page for Employee ID 3203611.">
+  <title>Employee Portal | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Employee Portal home">
+        <span class="brand-mark">EP</span>
+        <span>Employee Portal</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+        <span class="menu-toggle-line"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="nav-panel" id="primary-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+        <span class="employee-pill">Employee ID: 3203611</span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Employee ID: 3203611</p>
+          <h1>Welcome to Employee Portal</h1>
+          <p class="hero-text">
+            Access essential employee services, profile updates, and workplace resources from one simple, secure portal.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="login.html">Continue to Login</a>
+            <a class="btn btn-secondary" href="#services">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="dashboard-preview" aria-label="Employee portal dashboard preview">
+          <div class="preview-topbar">
+            <span class="status-row"><span class="status-dot"></span>Online</span>
+            <span class="preview-id">ID 3203611</span>
+          </div>
+          <div class="profile-strip">
+            <div class="avatar">RP</div>
+            <div>
+              <span class="profile-name">Employee Workspace</span>
+              <span class="profile-role">Personal dashboard</span>
+            </div>
+          </div>
+          <div class="metric-grid">
+            <div class="metric-card">
+              <span class="metric-value">24/7</span>
+              <span class="metric-label">Portal Access</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-value">04</span>
+              <span class="metric-label">Open Tasks</span>
+            </div>
+          </div>
+          <div class="activity-card">
+            <div class="activity-header">
+              <span>Weekly Activity</span>
+              <span>86%</span>
+            </div>
+            <div class="bar-chart" aria-hidden="true">
+              <span style="height: 42%"></span>
+              <span style="height: 68%"></span>
+              <span style="height: 54%"></span>
+              <span style="height: 78%"></span>
+              <span style="height: 64%"></span>
+              <span style="height: 88%"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="services">
+      <div class="container content-grid">
+        <div class="content-copy">
+          <p class="section-label">About the portal</p>
+          <h2>A focused workspace for everyday employee tasks</h2>
+          <p>
+            The Employee Portal brings frequently used services into a clean, responsive interface. It keeps important details visible, including Employee ID: 3203611, while maintaining a professional experience across devices.
+          </p>
+          <div class="feature-list" aria-label="Portal features">
+            <div class="feature-item">
+              <span class="feature-icon">01</span>
+              <span>Secure login with client-side validation.</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">02</span>
+              <span>Responsive layout for desktop and mobile use.</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">03</span>
+              <span>Deployment-ready static files for GitHub and Vercel.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-panel" aria-label="Employee service cards">
+          <a class="service-card reveal-card" href="login.html">
+            <span class="service-icon">A</span>
+            <strong>Attendance</strong>
+            <span>Review daily records and recent updates.</span>
+          </a>
+          <a class="service-card reveal-card" href="login.html">
+            <span class="service-icon">P</span>
+            <strong>Profile</strong>
+            <span>Keep personal information up to date.</span>
+          </a>
+          <a class="service-card reveal-card" href="login.html">
+            <span class="service-icon">R</span>
+            <strong>Requests</strong>
+            <span>Track approvals from one simple place.</span>
+          </a>
+          <a class="service-card reveal-card" href="login.html">
+            <span class="service-icon">S</span>
+            <strong>Support</strong>
+            <span>Find help for common workplace needs.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Employee Portal. All rights reserved.</p>
+      <p>Employee ID: 3203611</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
